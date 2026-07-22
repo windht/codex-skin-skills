@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Skin"
+  short_description: "Apply safe Codex renderer backgrounds"
+  default_prompt: "Use $codex-skin to apply a safe background color to my Codex Desktop renderer."
